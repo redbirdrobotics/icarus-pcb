@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Connectors_JST") (type "KiCad") (uri "/var/home/churruzz/KiCAD/Libraries/Connector_JST.pretty") (options "") (descr ""))
+)
